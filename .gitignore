@@ -1,0 +1,21 @@
+﻿# Dependencies and generated frontend files
+node_modules/
+dist/
+
+# Rust/Tauri build output and installers
+src-tauri/target/
+
+# Local temporary files
+/tmp/
+*.log
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
